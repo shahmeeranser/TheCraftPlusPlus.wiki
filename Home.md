@@ -7,4 +7,4 @@ CraftPlusPlus is a mod that aims to expand Minecraft and make it great again!!
 This Mod Adds a Variety of Features
  
 [Mobs](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Mobs)
-![Items](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Items)
+[Items](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Items)
