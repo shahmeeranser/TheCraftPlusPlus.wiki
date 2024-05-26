@@ -13,6 +13,6 @@ Sulphur Zombie naturally spawns in the Nether Waste biome
 ## Drops
 
 Sulphur Zombie can drop from 0 to 2 Rotten Flesh with each looting level increasing the drop rate by 1,
-It will also drop a Sulphur Chunk
+It will also drop a [Sulphur Chunk](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Sulphur-Chunk)
 
   
