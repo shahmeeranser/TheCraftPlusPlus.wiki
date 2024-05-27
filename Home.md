@@ -9,3 +9,5 @@ This Mod Adds a Variety of Features
 [**Mobs**](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Mobs)
 
 [**Items**](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Items)
+
+[**Blocks**](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Blocks)
