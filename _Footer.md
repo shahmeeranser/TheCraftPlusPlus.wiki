@@ -9,6 +9,7 @@
 3. **smooth amethyst slab**
 4. **smooth amethyst wall**
 # Chiseled Amethyst
+1. **chiseled amethyst**
 
 
 
