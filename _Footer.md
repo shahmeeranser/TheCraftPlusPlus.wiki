@@ -8,6 +8,11 @@
 7. **smooth amethyst slab**
 8. **smooth amethyst wall**
 9. **chiseled amethyst**
-
+# Compressed Copper
+1. **compressed copper block**
+# Sulphur Block
+1. **Sulphur Ore**
+2. **Sulphur Block**
+3. **Compressed Sulphur**
 
 
