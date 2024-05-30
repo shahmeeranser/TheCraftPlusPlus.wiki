@@ -3,13 +3,11 @@
 2. **amethyst brick stairs**
 3. **amethyst brick slab**
 4. **amethyst brick wall**
-# Amethyst Smooth Blocks
-1. **smooth amethyst** 
-2. **smooth amethyst stairs**
-3. **smooth amethyst slab**
-4. **smooth amethyst wall**
-# Chiseled Amethyst
-1. **chiseled amethyst**
+5. **smooth amethyst** 
+6. **smooth amethyst stairs**
+7. **smooth amethyst slab**
+8. **smooth amethyst wall**
+9. **chiseled amethyst**
 
 
 
