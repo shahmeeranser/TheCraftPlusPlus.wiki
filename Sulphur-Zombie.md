@@ -30,7 +30,7 @@ Baby Sulphur zombies behave similarly to the regular varient, with the following
 
 Sulphur Zombie Drops 0 - 2 [Rotten flesh](https://minecraft.wiki/w/Rotten_Flesh) each level of looting add one more rotten flesh upto 0 - 5 at looting 3
 
-it may also drop a sulphur chunk
+it may also drop a [Sulphur Chunk](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Sulphur-Chunk)
 
 # Behavior
 
