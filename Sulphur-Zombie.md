@@ -1,5 +1,8 @@
 Sulphur Zombie is a mob that roams around the nether waste biome
 
+it behaves like a normal [Zombie](https://minecraft.wiki/w/Zombie) except its immune to sunlight
+.it also has 30 health points (15 hearts) and 2 armor points by default
+
 # Spawning
 
 ## Natural generation 
@@ -32,6 +35,3 @@ Sulphur Zombie Drops 0 - 2 [Rotten flesh](https://minecraft.wiki/w/Rotten_Flesh)
 
 it may also drop a [Sulphur Chunk](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Sulphur-Chunk)
 
-# Behavior
-
-Sulphur Zombie Behaves like a normal [Zombie](https://minecraft.wiki/w/Zombie) except its immune to sunlight
