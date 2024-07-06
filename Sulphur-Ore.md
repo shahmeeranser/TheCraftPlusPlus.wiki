@@ -14,4 +14,4 @@ Sulphur Ore Generates in [Nether Waste](https://minecraft.wiki/w/Nether_Wastes) 
 
 ## Smelting
 
-Sulphur Ore can be [Smelted](https://minecraft.wiki/w/Smelting) into Sulphur chunk
+Sulphur Ore can be [Smelted](https://minecraft.wiki/w/Smelting) into [Sulphur Chunk](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Sulphur-Chunk)
