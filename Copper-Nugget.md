@@ -1,0 +1,1 @@
+Copper nuggets are pieces of copper that can be obtained by [smelting](https://minecraft.wiki/w/Smelting) [Copper tools](https://minecraft.wiki/w/Tool),[Copper sword](https://minecraft.wiki/w/Sword) or [Copper armor](https://minecraft.wiki/w/Armor). One Copper nugget is worth one-ninth of an [Copper ingot](https://minecraft.wiki/w/Copper_ingot).
