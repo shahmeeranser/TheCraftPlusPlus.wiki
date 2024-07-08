@@ -7,3 +7,14 @@ Copper nuggets are pieces of copper that can be obtained by [smelting](https://m
 ![2024-07-07_17 54 09](https://github.com/TheJeeZed/TheCraftPlusPlus/assets/125496506/440f22ce-893b-40cb-a0a3-63c34fdd6044)
 
 ## Smelting
+
+one nugget can be obtained by each peace of [Copper tool](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Copper-tools),[Copper sword](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Copper-Sword) or [Copper armor](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Copper-armor)
+
+# Usage 
+
+## Crafting
+ 
+
+
+ 
+
