@@ -14,6 +14,7 @@ one nugget can be obtained by each peace of [Copper tool](https://github.com/The
 
 ## Crafting
  
+![2024-07-07_17 54 09](https://github.com/TheJeeZed/TheCraftPlusPlus/assets/125496506/c21114fc-a0e2-4b77-a618-a83616ee321e)
 
 
  
