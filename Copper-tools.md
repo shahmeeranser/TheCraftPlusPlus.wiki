@@ -1,5 +1,7 @@
 Copper tools is a tool set offered in craftplusplus
 
+# Stats
+
 # Obtaining
 
 ## Crafting
