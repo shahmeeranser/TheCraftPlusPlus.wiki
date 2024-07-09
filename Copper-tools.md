@@ -1,1 +1,27 @@
-tools
+Copper tools is a tool set offered in craftplusplus
+
+# Obtaining
+
+## Crafting
+
+### pickaxe
+
+![2024-07-08_10 47 32](https://github.com/TheJeeZed/TheCraftPlusPlus/assets/125496506/6b302c14-a56d-4f2c-b14e-35da18502ccb)
+
+### axe
+
+![2024-07-08_10 47 38](https://github.com/TheJeeZed/TheCraftPlusPlus/assets/125496506/4ee3ea2b-2d7b-4d9a-9aaf-952e24969a5b)
+
+### shovel
+
+![2024-07-08_10 47 22](https://github.com/TheJeeZed/TheCraftPlusPlus/assets/125496506/8a9b2ffa-4a00-4bd7-a6a2-de4ea26b4671)
+
+### hoe
+
+![2024-07-08_10 47 27](https://github.com/TheJeeZed/TheCraftPlusPlus/assets/125496506/a44eefc2-4c48-4705-bbcf-767778388e88)
+
+# Usage
+
+## Smelting
+
+[Copper Nugget](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Copper-Nugget) can be obtained by smelting Copper Tools
