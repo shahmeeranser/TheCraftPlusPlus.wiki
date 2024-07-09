@@ -23,5 +23,6 @@ Boots: Armor = 2 , Durability = 156
 
 ### Boots
 
-![Uploading 2024-07-08_10.57.33.png…]()
+![2024-07-08_10 57 33](https://github.com/TheJeeZed/TheCraftPlusPlus/assets/125496506/c046a4fe-9469-49d4-99c0-a17db5f50824)
+
 
