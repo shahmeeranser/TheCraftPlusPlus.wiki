@@ -2,11 +2,11 @@ Turtle armor set is an expansion to the existing [Turtle Shell](https://minecraf
 
 # Stats
 
-Chestplate: Armor = 5 , Durability = 192
+Chestplate: Armor = 6 , Durability = 400
 
-Leggings: Armor = 5 , Durability = 192
+Leggings: Armor = 5 , Durability = 375
 
-Boots: Armor = 2 , Durability = 156
+Boots: Armor = 2 , Durability = 325
 
 # Obtaining
 
