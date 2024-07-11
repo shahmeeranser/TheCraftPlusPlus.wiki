@@ -6,7 +6,7 @@ Charcoal Block is a new block added to compress [Charcoal](https://minecraft.wik
 
 ![2024-07-08_10 58 00](https://github.com/TheJeeZed/TheCraftPlusPlus/assets/125496506/3f10a147-af55-48d2-8b55-aef89dd39d24)
 
-#Usage
+# Usage
 
 ## Crafting
 
