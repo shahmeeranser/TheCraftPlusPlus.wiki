@@ -1,4 +1,4 @@
-Compressed Sulphur block is a new type of copper block that further shortens the storage requirement of Sulphur. each Compressed Sulphur block is made up of 9 or 81 [Sulphur Chunk](Compressed Copper block is a new type of copper block that further shortens the storage requirement of copper. each compressed Sulphur block is made up of 9  or 81 [Sulphur Chunk](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Sulphur-Chunk)
+Compressed Sulphur block is a new type of copper block that further shortens the storage requirement of Sulphur.each compressed Sulphur block is made up of 9  or 81 [Sulphur Chunk](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Sulphur-Chunk)
 
 # Obtaining
 
