@@ -1,4 +1,4 @@
-Sulphur Block is made up of 9  [Sulphur Chunk](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Sulphur-Chunk) 
+Sulphur Block is made up of 9  [Sulphur Chunk](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Sulphur-Chunk) . it is a block version to store Sulphur
 
 # Obtaining
 
