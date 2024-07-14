@@ -1,4 +1,4 @@
-Smooth amethyst is a new varient of [Amethyst Block](https://minecraft.wiki/w/Block_of_Amethyst) , bringing more uses to it , its has its own slab,stair and wall varient
+Smooth amethyst is a new variant of [Amethyst Block](https://minecraft.wiki/w/Block_of_Amethyst) , bringing more uses to it , its has its own slab,stair and wall variant
 
 # Obtaining
 
