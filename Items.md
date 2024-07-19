@@ -8,4 +8,6 @@ CraftPlusPlus Adds the Following Items to the Minecraft Universe
 
 [Copper Nugget](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Copper-Nugget)
 
+[Copper Sword](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Copper-Sword)
+
 [Sulphur Chunk](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Sulphur-Chunk)
