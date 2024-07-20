@@ -1,4 +1,4 @@
-Copper tools is a tool set offered in craftplusplus
+Copper tools is a tool set offered 
 
 # Stats
 
