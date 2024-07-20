@@ -16,6 +16,8 @@ Mining Level: 2
 
 Mining Speed: 8 
 
+Enchantibility: 15
+
 # Obtaining
 
 ## Crafting
