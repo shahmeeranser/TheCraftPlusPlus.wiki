@@ -2,7 +2,17 @@ Copper sword is a new Sword Varient that is crafted from Copper
 
 # Stats
 
-TODO : add stats
+DMG: +6
+
+Attack Speed: 1.6
+
+Durability: 185
+
+Mining Level: 2
+
+Mining Speed: 8
+
+Enchantibility: 15
 
 # Obtaining
 
