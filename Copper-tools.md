@@ -26,4 +26,6 @@ Copper tools is a tool set offered in craftplusplus
 
 ## Smelting
 
-[Copper Nugget](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Copper-Nugget) can be obtained by smelting Copper Tools
+any tool can be used 
+
+![2024-07-20_20 33 06](https://github.com/user-attachments/assets/dc960b3c-80b8-42d4-bb58-2068774e7dfe)
