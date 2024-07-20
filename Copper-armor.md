@@ -34,4 +34,6 @@ Boots: Armor = 2 , Durability = 156
 
 ## Smelting
 
-[Copper Nugget](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Copper-Nugget) can be obtained by smelting Copper armor
+![2024-07-20_20 33 22](https://github.com/user-attachments/assets/23f81a55-56c7-48f0-a319-8a5739f1abde)
+
+any armor piece can be used
