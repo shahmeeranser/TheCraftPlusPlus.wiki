@@ -2,19 +2,19 @@ Copper tools is a tool set offered in craftplusplus
 
 # Stats
 
-            DMG     Attack Speed
+Axe => DMG: +9 Attack Speed: 0.9
 
-Axe        +9     0.9
+Shovel => DMG: +4.5 Attack Speed: 1
 
-Shovel     +4.5   1
+Hoe => DMG: +1 Attack Speed: 0.3
 
-Hoe        +1     0.3
+Pickaxe => DMG: +4 Attack Speed: 1.2
 
-Pickaxe    +4     1.2
+Durability: 185
 
-Durability:
+Mining Level: 2
 
-Mining Level:
+Mining Speed: 8 
 
 # Obtaining
 
