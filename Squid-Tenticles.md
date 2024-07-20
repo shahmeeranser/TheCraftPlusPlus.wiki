@@ -3,7 +3,8 @@ Squids now Drop Squid Tentacle which can be cooked into
 # Stats
 
 Hunger: 2
-Saturation: 
+
+Saturation: 0.2
 
 ## Effect
 
