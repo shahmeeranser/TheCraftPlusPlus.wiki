@@ -4,7 +4,7 @@ Smooth amethyst is a new variant of [Amethyst Block](https://minecraft.wiki/w/Bl
 
 ## Smelting
 
-Smooth amethyst can be obtained by smelting amethyst block
+![2024-07-20_20 25 58](https://github.com/user-attachments/assets/f1d2c985-0a74-49b8-9260-42e766620eea)
 
 # Uses
 
