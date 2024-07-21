@@ -17,3 +17,5 @@ Interacting with a [Water Source](https://minecraft.wiki/w/Water) while holding 
 Interacting with a [Cow](https://minecraft.wiki/w/Cow) while holding Copper Bucket will give Copper Milk Bucket  
 
 ## Smelting
+
+![2024-07-21_11 47 19](https://github.com/user-attachments/assets/3bbd195b-d384-4349-aa54-4e11bd28c08f)
