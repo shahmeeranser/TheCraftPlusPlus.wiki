@@ -4,6 +4,8 @@ CraftPlusPlus Adds the Following Items to the Minecraft Universe
 
 [Cooked Squid Tentacles](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Cooked-Squid-Tenticles)
 
+[Soup of the Sea](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Soup-of-the-Sea)
+
 [Turtle Armor](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Turtle-Armor)
 
 [Copper Armor](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Copper-armor)
