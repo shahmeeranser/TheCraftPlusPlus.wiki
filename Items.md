@@ -1,5 +1,7 @@
 CraftPlusPlus Adds the Following Items to the Minecraft Universe 
 
+[Cotton Seeds](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Cotton-Seeds)
+
 [Cotton](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Cotton)
 
 [Squid Tentacles](https://github.com/TheJeeZed/TheCraftPlusPlus/wiki/Squid-Tenticles)
